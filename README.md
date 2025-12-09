@@ -2,8 +2,6 @@
 
 ![Weather-KMP Logo](composeApp/src/androidMain/ic_launcher-playstore.png) <!-- Replace with your actual logo URL -->
 
-A modern, cross-platform weather application built with **Kotlin Multiplatform (KMP)** to deliver real-time weather updates and forecasts. Weather-KMP leverages a shared codebase to provide a seamless experience across **Android**, **iOS**, and potentially other platforms, with a focus on clean architecture, modern design, and robust performance.
-
 ## ✨ Features
 
 - **Cross-Platform Compatibility**: Write once, run on Android and iOS with shared business logic using Kotlin Multiplatform.
@@ -20,8 +18,6 @@ A modern, cross-platform weather application built with **Kotlin Multiplatform (
 | Android                             | iOS                         | Desktop                             |
 |-------------------------------------|-----------------------------|-------------------------------------|
 | ![Android](screenshots/android.png) | ![iOs](screenshots/ios.png) | ![Desktop](screenshots/desktop.png) |
-
-*Replace the placeholder image URLs above with your actual screenshot URLs.*
 
 ## 🛠️ Tech Stack
 
@@ -43,18 +39,6 @@ A modern, cross-platform weather application built with **Kotlin Multiplatform (
 - **Git**: To clone the repository.
 
 Please follow the [Code of Conduct](CODE_OF_CONDUCT.md) and ensure your code adheres to the project's style guidelines.
-
-## 📜 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE.md) file for details.
-
-## 📥 Download
-
-You can download the latest version of the README.md file [here](https://raw.githubusercontent.com/mammetmyrat/Weather-KMP/main/README.md).
-
-## 📬 Contact
-
-For questions or feedback, reach out via [GitHub Issues](https://github.com/mammetmyrat/Weather-KMP/issues) or contact the maintainer at [mammetmyrat20020709@gmail.com](mailto:your-email@example.com).
 
 ---
 
